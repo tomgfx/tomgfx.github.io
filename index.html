@@ -233,5 +233,6 @@ if('IntersectionObserver'in window){var near=new IntersectionObserver(function(e
 new IntersectionObserver(function(e){on=e[e.length-1].isIntersecting;if(on){if(!calm)run()}else{v.pause();quiet()}},{threshold:.3}).observe(f);v.oncanplay=function(){if(on&&!calm&&v.paused)run()}}
 b.onclick=function(){if(!v.muted){quiet();if(calm)v.pause();return}v.muted=false;v.loop=false;v.currentTime=0;b.textContent='SOUND OFF';run()};
 v.onended=function(){quiet();if(!calm){v.currentTime=0;run()}}})()</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "dea9c21ad74c4a62a24c700f76300100"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
